@@ -1,0 +1,13 @@
+{
+  "name": "cou-bus-gps-occupancy-backend",
+  "version": "1.0.0",
+  "description": "Group 10 - Member 1 (Tasmia, ID: 12208023): Backend & GPS Data Handling for CoU Bus Seat Allocation System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
