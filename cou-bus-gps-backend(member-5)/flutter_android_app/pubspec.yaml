@@ -1,0 +1,20 @@
+name: cou_bus_live_occupancy
+description: Group 10 - Member 4 (Mimo, ID 12208028) Flutter Android Live Occupancy Interface for CoU Bus Seat Allocation System
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

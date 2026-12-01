@@ -1,7 +1,12 @@
 {
   "name": "cou-bus-gps-occupancy-system",
+<<<<<<< HEAD
   "version": "1.2.0",
   "description": "Group 10 - Member 1 (Tasmia, 12208023), Member 2 (Mahmuda, 12208010) & Member 3 (Rima, 12208029): CoU Bus Seat Allocation Live Occupancy System",
+=======
+  "version": "1.4.0",
+  "description": "Group 10 - Members 1 (Tasmia), 2 (Mahmuda), 3 (Rima), 4 (Mimo) & 5 (Sumaia): Backend, Web Dashboard, Flutter Android & Auto-Refresh/Alerts",
+>>>>>>> 13a1d863d41ac8f3d09ed317091e6f931c828bb1
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

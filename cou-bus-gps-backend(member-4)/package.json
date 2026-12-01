@@ -1,0 +1,14 @@
+{
+  "name": "cou-bus-gps-occupancy-system",
+  "version": "1.3.0",
+  "description": "Group 10 - Members 1 (Tasmia), 2 (Mahmuda), 3 (Rima) & 4 (Mimo): Backend, Web Dashboard & Flutter Android Live Occupancy Interface",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/occupancyTest.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
