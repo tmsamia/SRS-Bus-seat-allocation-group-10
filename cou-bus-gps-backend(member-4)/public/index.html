@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CoU Bus Live Occupancy Dashboard — Group 10</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <span class="univ-tag">COMILLA UNIVERSITY • CSE • GROUP 10</span>
+        <h1>CoU Bus Live Seat Availability & Occupancy</h1>
+        <p class="subtitle">Real-time bus seat occupancy and GPS tracking status for riders</p>
+      </div>
+      <div class="header-actions">
+        <span id="connectionBadge" class="conn-badge conn-live">Connected to API</span>
+        <button id="refreshBtn" class="btn-refresh" type="button">Refresh Now</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Summary Statistics -->
+    <section class="summary-grid" aria-label="Fleet Summary">
+      <div class="summary-card">
+        <span class="summary-label">Total Active Buses</span>
+        <strong id="statTotalBuses" class="summary-value">0</strong>
+      </div>
+      <div class="summary-card status-border-available">
+        <span class="summary-label">Available (&lt;80%)</span>
+        <strong id="statAvailableBuses" class="summary-value text-available">0</strong>
+      </div>
+      <div class="summary-card status-border-nearly">
+        <span class="summary-label">Nearly Full (80–99%)</span>
+        <strong id="statNearlyFullBuses" class="summary-value text-nearly">0</strong>
+      </div>
+      <div class="summary-card status-border-full">
+        <span class="summary-label">Full (100%)</span>
+        <strong id="statFullBuses" class="summary-value text-full">0</strong>
+      </div>
+    </section>
+
+    <!-- Search, Filter & Legend -->
+    <section class="controls-bar">
+      <div class="search-box">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search by bus name, ID, trip, or route..."
+          aria-label="Search buses"
+        />
+      </div>
+
+      <div class="filter-group" role="group" aria-label="Filter by occupancy status">
+        <button class="filter-btn active" data-filter="ALL" type="button">All Buses</button>
+        <button class="filter-btn" data-filter="Available" type="button">Available</button>
+        <button class="filter-btn" data-filter="Nearly Full" type="button">Nearly Full</button>
+        <button class="filter-btn" data-filter="Full" type="button">Full</button>
+      </div>
+    </section>
+
+    <section class="legend-bar">
+      <div class="legend-items">
+        <span><i class="dot dot-available"></i> Available (&lt; 80%)</span>
+        <span><i class="dot dot-nearly"></i> Nearly Full (80% – 99%)</span>
+        <span><i class="dot dot-full"></i> Full (100%)</span>
+      </div>
+      <div class="last-sync">
+        Last synced: <span id="lastUpdatedTime">--</span>
+      </div>
+    </section>
+
+    <!-- Bus Cards Grid -->
+    <section id="busGrid" class="bus-grid" aria-live="polite"></section>
+
+    <div id="emptyState" class="empty-state hidden">
+      No buses match your current search or filter criteria.
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      CoU Bus Seat Allocation System — Group 10 (Tasmia • Mahmuda • Rima • Mimo • Sumaia • Monika)
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
