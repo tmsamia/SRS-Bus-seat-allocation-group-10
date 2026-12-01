@@ -1,0 +1,14 @@
+{
+  "name": "cou-bus-gps-occupancy-system",
+  "version": "1.2.0",
+  "description": "Group 10 - Member 1 (Tasmia, 12208023), Member 2 (Mahmuda, 12208010) & Member 3 (Rima, 12208029): CoU Bus Seat Allocation Live Occupancy System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/occupancyTest.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
