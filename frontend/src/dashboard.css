@@ -1,0 +1,154 @@
+.intro-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.refresh-button,
+.filter-button {
+  border: 1px solid #dfe7df;
+  border-radius: 8px;
+  background: #fff;
+  color: #344a3c;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 9px 13px;
+  cursor: pointer;
+}
+
+.refresh-button:hover,
+.filter-button:hover {
+  border-color: #3b8a61;
+}
+
+.refresh-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 24px;
+}
+
+.summary-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e7ece7;
+  border-left: 3px solid #96a69b;
+  border-radius: 10px;
+  background: #fff;
+  padding: 13px 15px;
+  color: #718077;
+  font-size: 11px;
+}
+
+.summary-card strong {
+  color: #283d31;
+  font: 700 20px Manrope, sans-serif;
+}
+
+.summary-card.available {
+  border-left-color: #39a46b;
+}
+
+.summary-card.nearly-full {
+  border-left-color: #d79a2b;
+}
+
+.summary-card.full {
+  border-left-color: #d65b50;
+}
+
+.dashboard-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.search-field {
+  flex: 1;
+  min-width: 180px;
+}
+
+.search-field input {
+  width: 100%;
+  border: 1px solid #e1e8e1;
+  border-radius: 8px;
+  background: #fff;
+  color: #283d31;
+  font: inherit;
+  font-size: 12px;
+  padding: 10px 12px;
+}
+
+.search-field input:focus {
+  outline: 2px solid #80b995;
+  outline-offset: 1px;
+}
+
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filter-button {
+  padding: 8px 10px;
+}
+
+.filter-button.active {
+  border-color: #235c43;
+  background: #235c43;
+  color: #fff;
+}
+
+.progress.nearly-full span {
+  background: #d79a2b;
+}
+
+.progress.full span {
+  background: #d65b50;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 700px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-controls {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .search-field {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .intro-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
