@@ -44,3 +44,4 @@ GPS coordinates and seat totals are validated. Older GPS updates do not replace 
 GPS older than `GPS_MAX_AGE_SECONDS` (default 90) is treated as unavailable; the view then
 selects booking occupancy. Occupancy counts, percentage, and status are supplied by the
 occupancy module rather than calculated here.
+# SRS-Bus-seat-allocation-group-10
